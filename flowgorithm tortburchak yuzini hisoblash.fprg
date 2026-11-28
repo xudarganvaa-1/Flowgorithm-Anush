@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flowgorithm tortburchak yuzini hisoblash"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-19 05:42:45 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtMktFTTdITDsyMDI2LTExLTE5OzA0OjU2OjMyIFBNOzI5MzA="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtMktFTTdITDsyMDI2LTExLTE5OzA1OjQyOjQ1IFBNOzE7MzAzOA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="yuza" type="Real" array="False" size=""/>
+            <declare name="perimetr" type="Real" array="False" size=""/>
+            <declare name="tomoni" type="Real" array="False" size=""/>
+            <output expression="&quot;Kvadrat tomonining uzunligini kiriting(cm):&quot;" newline="True"/>
+            <input variable="tomoni"/>
+            <assign variable="perimetr" expression="4 * tomoni"/>
+            <assign variable="yuza" expression="tomoni * tomoni"/>
+            <output expression="&quot;Kvadrat perimetri:&quot;&amp; perimetr" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

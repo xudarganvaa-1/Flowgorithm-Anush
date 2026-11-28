@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flowgorithm kutubxona ruhsati"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-28 05:16:04 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtMktFTTdITDsyMDI2LTExLTI4OzA1OjA3OjM3IFBNOzI5MzI="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtMktFTTdITDsyMDI2LTExLTI4OzA1OjE2OjA0IFBNOzE7MzAzNA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Ism" type="String" array="False" size=""/>
+            <declare name="Yosh" type="Integer" array="False" size=""/>
+            <declare name="KirishRuhsati" type="Boolean" array="False" size=""/>
+            <output expression="&quot;Ismingizni kiriting&quot;" newline="True"/>
+            <input variable="Ism"/>
+            <output expression="&quot;Yoshingizni kiriting&quot;" newline="True"/>
+            <input variable="Yosh"/>
+            <assign variable="KirishRuhsati" expression="Yosh &gt;=16"/>
+            <if expression="Yosh &gt;=16">
+                <then>
+                    <output expression="&quot;Kutubxonaga ruhsat&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Kiritilmaysiz&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

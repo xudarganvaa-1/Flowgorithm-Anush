@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flowgorithm dars"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-17 05:21:35 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtMktFTTdITDsyMDI2LTExLTE3OzA0OjU5OjQzIFBNOzI5MzM="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtMktFTTdITDsyMDI2LTExLTE3OzA1OjIxOjM1IFBNOzE7MzAzMg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Year" type="Integer" array="False" size=""/>
+            <declare name="Yosh" type="Integer" array="False" size=""/>
+            <output expression="&quot;Tug`ilgan yilingizni kiriting&quot;" newline="True"/>
+            <input variable="Yosh"/>
+            <assign variable="Yosh" expression="2026-Year"/>
+            <output expression="Yosh" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

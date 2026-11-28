@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flowgorithm ma'lumotlar"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-26 05:46:41 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtMktFTTdITDsyMDI2LTExLTI2OzA1OjM0OjI4IFBNOzI5MzA="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtMktFTTdITDsyMDI2LTExLTI2OzA1OjQ2OjQxIFBNOzE7MzAzNg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Ismi" type="String" array="False" size=""/>
+            <declare name="Yoshi" type="Integer" array="False" size=""/>
+            <declare name="Boyi" type="Real" array="False" size=""/>
+            <declare name="Vazni" type="Real" array="False" size=""/>
+            <output expression="&quot;Ismingizni kiriting&quot;" newline="True"/>
+            <input variable="Ismi"/>
+            <output expression="&quot;Yoshingizni kiriting&quot;" newline="True"/>
+            <input variable="Yoshi"/>
+            <output expression="&quot;Boyingizni kiriting&quot;" newline="True"/>
+            <input variable="Boyi"/>
+            <output expression="&quot;Vazningizni kiriting&quot;" newline="True"/>
+            <input variable="Vazni"/>
+        </body>
+    </function>
+</flowgorithm>
