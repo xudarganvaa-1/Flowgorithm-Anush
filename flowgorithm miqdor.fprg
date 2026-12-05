@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flowgorithm miqdor"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-05 05:20:33 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtMktFTTdITDsyMDI2LTEyLTA1OzA1OjA5OjQ1IFBNOzI5Mjk="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtMktFTTdITDsyMDI2LTEyLTA1OzA1OjIwOjMzIFBNOzE7MzAyNw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Miqdor" type="Integer" array="False" size=""/>
+            <do expression="Miqdor &gt; 1 and Miqdor &gt;50">
+                <output expression="&quot;Miqdorni kiriting&quot;" newline="True"/>
+                <input variable="Miqdor"/>
+            </do>
+            <output expression="&quot;Miqdor qabul qilindi:&quot; &amp; Miqdor" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
