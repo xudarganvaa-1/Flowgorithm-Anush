@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flowgoritim jadval"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-09 08:43:36 "/>
+        <attribute name="created" value="dXNlcjtXSU4tMEJBRkJEUjBESk87MjAyNi0xMi0wOTsiMDg6MzU6NTcgIjsyNjY5"/>
+        <attribute name="edited" value="dXNlcjtXSU4tMEJBRkJEUjBESk87MjAyNi0xMi0wOTsiMDg6NDM6MzYgIjsxOzI3NzM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, i" type="Integer" array="False" size=""/>
+            <output expression="&quot;Qaysi sonning jadvali kerak?&quot;" newline="True"/>
+            <input variable="n"/>
+            <for variable="i" start="1" end="n" direction="inc" step="1"/>
+            <output expression="n &amp; &quot;x&quot; &amp; i &amp;&quot; = &quot; &amp;(n*i)" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

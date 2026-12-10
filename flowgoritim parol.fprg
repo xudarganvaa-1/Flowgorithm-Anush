@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flowgoritim parol"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-09 09:18:59 "/>
+        <attribute name="created" value="dXNlcjtXSU4tMEJBRkJEUjBESk87MjAyNi0xMi0wOTsiMDk6MTM6MTAgIjsyNjU1"/>
+        <attribute name="edited" value="dXNlcjtXSU4tMEJBRkJEUjBESk87MjAyNi0xMi0wOTsiMDk6MTg6NTkgIjsxOzI3ODE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Parol" type="String" array="False" size=""/>
+            <do expression="Parol != &quot;flow2026&quot;">
+                <output expression="&quot;Parolni kiriting:&quot;" newline="True"/>
+                <input variable="Parol"/>
+            </do>
+            <output expression="&quot;Parol to`g`ri! kirish mumkin.&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

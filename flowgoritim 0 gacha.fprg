@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flowgoritim 0 gacha"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-09 08:56:45 "/>
+        <attribute name="created" value="dXNlcjtXSU4tMEJBRkJEUjBESk87MjAyNi0xMi0wOTsiMDg6NDQ6MjQgIjsyNjYz"/>
+        <attribute name="edited" value="dXNlcjtXSU4tMEJBRkJEUjBESk87MjAyNi0xMi0wOTsiMDg6NTY6NDUgIjsxOzI3Nzc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="son, s, soni" type="Integer" array="False" size=""/>
+            <assign variable="s" expression="0"/>
+            <assign variable="soni" expression="0"/>
+            <output expression="&quot;Son kiriting(tugatish-0):&quot;" newline="True"/>
+            <input variable="son"/>
+            <while expression="son != 0">
+                <assign variable="s" expression="s+ son"/>
+                <assign variable="soni" expression="soni + 1"/>
+                <output expression="&quot;Keyingi son(tugatish-0):&quot;" newline="True"/>
+                <input variable="son"/>
+            </while>
+            <output expression="&quot;Siz:&quot; &amp; soni &amp;&quot; ta son kiritdingiz. Yig`indi : &quot; &amp; s" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

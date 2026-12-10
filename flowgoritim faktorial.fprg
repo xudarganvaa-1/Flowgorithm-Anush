@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flowgoritim faktorial"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-09 08:35:24 "/>
+        <attribute name="created" value="dXNlcjtXSU4tMEJBRkJEUjBESk87MjAyNi0xMi0wOTsiMDg6MjY6MzMgIjsyNjYz"/>
+        <attribute name="edited" value="dXNlcjtXSU4tMEJBRkJEUjBESk87MjAyNi0xMi0wOTsiMDg6MzU6MjQgIjsxOzI3NzE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, i, p" type="Integer" array="False" size=""/>
+            <output expression="&quot;sonni kiriting&quot;" newline="True"/>
+            <input variable="n"/>
+            <assign variable="p" expression="1"/>
+            <for variable="i" start="1" end="n" direction="inc" step="1">
+                <assign variable="p" expression="p*i"/>
+            </for>
+            <output expression="&quot;Faktorial: &quot; &amp; p" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
