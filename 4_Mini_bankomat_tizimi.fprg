@@ -1,0 +1,121 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value="Mini bankomat tizimi"/>
+        <attribute name="authors" value="Umidbek"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-15 08:00:00 AM"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="pin" type="Integer" array="False" size=""/>
+            <declare name="kiritilgan" type="Integer" array="False" size=""/>
+            <declare name="urinish" type="Integer" array="False" size=""/>
+            <declare name="tanlov" type="Integer" array="False" size=""/>
+            <declare name="balans" type="Real" array="False" size=""/>
+            <declare name="summa" type="Real" array="False" size=""/>
+            <declare name="kirdi" type="Boolean" array="False" size=""/>
+            <assign variable="pin" expression="1234"/>
+            <assign variable="balans" expression="1000000"/>
+            <assign variable="urinish" expression="0"/>
+            <assign variable="tanlov" expression="0"/>
+            <assign variable="kirdi" expression="false"/>
+            <output expression="&quot;=== MINI BANKOMAT ===&quot;" newline="True"/>
+            <while expression="(urinish &lt; 3) and (kirdi == false)">
+                <output expression="&quot;PIN-kodni kiriting: &quot;" newline="False"/>
+                <input variable="kiritilgan"/>
+                <if expression="kiritilgan == pin">
+                    <then>
+                        <assign variable="kirdi" expression="true"/>
+                    </then>
+                    <else>
+                        <assign variable="urinish" expression="urinish + 1"/>
+                        <output expression="&quot;Noto'g'ri PIN-kod!&quot;" newline="True"/>
+                        <if expression="urinish &lt; 3">
+                            <then>
+                                <output expression="&quot;Qolgan urinishlar: &quot; &amp; (3 - urinish)" newline="True"/>
+                            </then>
+                            <else/>
+                        </if>
+                    </else>
+                </if>
+            </while>
+            <if expression="kirdi == true">
+                <then>
+                    <do expression="tanlov &lt;&gt; 4">
+                        <output expression="&quot;&quot;" newline="True"/>
+                        <output expression="&quot;--- ASOSIY MENYU ---&quot;" newline="True"/>
+                        <output expression="&quot;1. Balansni ko'rish&quot;" newline="True"/>
+                        <output expression="&quot;2. Pul yechish&quot;" newline="True"/>
+                        <output expression="&quot;3. Pul qo'yish&quot;" newline="True"/>
+                        <output expression="&quot;4. Chiqish&quot;" newline="True"/>
+                        <output expression="&quot;Tanlang (1-4): &quot;" newline="False"/>
+                        <input variable="tanlov"/>
+                        <if expression="tanlov == 1">
+                            <then>
+                                <output expression="&quot;Joriy balans: &quot; &amp; balans &amp; &quot; so'm&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <if expression="tanlov == 2">
+                                    <then>
+                                        <output expression="&quot;Yechiladigan summa: &quot;" newline="False"/>
+                                        <input variable="summa"/>
+                                        <if expression="summa &lt;= 0">
+                                            <then>
+                                                <output expression="&quot;Xato: summa musbat bo'lishi kerak!&quot;" newline="True"/>
+                                            </then>
+                                            <else>
+                                                <if expression="summa &gt; balans">
+                                                    <then>
+                                                        <output expression="&quot;Xato: hisobda mablag' yetarli emas!&quot;" newline="True"/>
+                                                    </then>
+                                                    <else>
+                                                        <assign variable="balans" expression="balans - summa"/>
+                                                        <output expression="&quot;Siz &quot; &amp; summa &amp; &quot; so'm yechdingiz.&quot;" newline="True"/>
+                                                        <output expression="&quot;Qolgan balans: &quot; &amp; balans &amp; &quot; so'm&quot;" newline="True"/>
+                                                    </else>
+                                                </if>
+                                            </else>
+                                        </if>
+                                    </then>
+                                    <else>
+                                        <if expression="tanlov == 3">
+                                            <then>
+                                                <output expression="&quot;Qo'yiladigan summa: &quot;" newline="False"/>
+                                                <input variable="summa"/>
+                                                <if expression="summa &lt;= 0">
+                                                    <then>
+                                                        <output expression="&quot;Xato: summa musbat bo'lishi kerak!&quot;" newline="True"/>
+                                                    </then>
+                                                    <else>
+                                                        <assign variable="balans" expression="balans + summa"/>
+                                                        <output expression="&quot;Siz &quot; &amp; summa &amp; &quot; so'm qo'ydingiz.&quot;" newline="True"/>
+                                                        <output expression="&quot;Yangi balans: &quot; &amp; balans &amp; &quot; so'm&quot;" newline="True"/>
+                                                    </else>
+                                                </if>
+                                            </then>
+                                            <else>
+                                                <if expression="tanlov == 4">
+                                                    <then>
+                                                        <output expression="&quot;Xizmatdan foydalanganingiz uchun rahmat!&quot;" newline="True"/>
+                                                    </then>
+                                                    <else>
+                                                        <output expression="&quot;Xato: noto'g'ri tanlov!&quot;" newline="True"/>
+                                                    </else>
+                                                </if>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </do>
+                </then>
+                <else>
+                    <output expression="&quot;PIN 3 marta noto'g'ri kiritildi. Karta bloklandi!&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

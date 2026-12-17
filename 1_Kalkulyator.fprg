@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value="Kalkulyator"/>
+        <attribute name="authors" value="Umidbek"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-15 08:00:00 AM"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Real" array="False" size=""/>
+            <declare name="b" type="Real" array="False" size=""/>
+            <declare name="natija" type="Real" array="False" size=""/>
+            <declare name="amal" type="String" array="False" size=""/>
+            <declare name="davom" type="String" array="False" size=""/>
+            <assign variable="davom" expression="&quot;ha&quot;"/>
+            <output expression="&quot;=== KALKULYATOR ===&quot;" newline="True"/>
+            <while expression="(davom == &quot;ha&quot;) or (davom == &quot;Ha&quot;)">
+                <output expression="&quot;&quot;" newline="True"/>
+                <output expression="&quot;Birinchi sonni kiriting: &quot;" newline="False"/>
+                <input variable="a"/>
+                <output expression="&quot;Amalni kiriting (+, -, *, /): &quot;" newline="False"/>
+                <input variable="amal"/>
+                <output expression="&quot;Ikkinchi sonni kiriting: &quot;" newline="False"/>
+                <input variable="b"/>
+                <if expression="amal == &quot;+&quot;">
+                    <then>
+                        <assign variable="natija" expression="a + b"/>
+                        <output expression="&quot;Natija: &quot; &amp; natija" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="amal == &quot;-&quot;">
+                            <then>
+                                <assign variable="natija" expression="a - b"/>
+                                <output expression="&quot;Natija: &quot; &amp; natija" newline="True"/>
+                            </then>
+                            <else>
+                                <if expression="amal == &quot;*&quot;">
+                                    <then>
+                                        <assign variable="natija" expression="a * b"/>
+                                        <output expression="&quot;Natija: &quot; &amp; natija" newline="True"/>
+                                    </then>
+                                    <else>
+                                        <if expression="amal == &quot;/&quot;">
+                                            <then>
+                                                <if expression="b == 0">
+                                                    <then>
+                                                        <output expression="&quot;Xato: nolga bo'lib bo'lmaydi!&quot;" newline="True"/>
+                                                    </then>
+                                                    <else>
+                                                        <assign variable="natija" expression="a / b"/>
+                                                        <output expression="&quot;Natija: &quot; &amp; natija" newline="True"/>
+                                                    </else>
+                                                </if>
+                                            </then>
+                                            <else>
+                                                <output expression="&quot;Xato: noto'g'ri amal kiritildi!&quot;" newline="True"/>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+                <output expression="&quot;Davom etasizmi? (ha/yoq): &quot;" newline="False"/>
+                <input variable="davom"/>
+            </while>
+            <output expression="&quot;Dastur tugadi. Rahmat!&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
